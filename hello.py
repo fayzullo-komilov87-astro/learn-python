@@ -1,2 +1,2 @@
-print("Hello World!")
-print("I am starting to learn programming.")
+age = int(input())
+print(f"Next year: {age + 1}")
