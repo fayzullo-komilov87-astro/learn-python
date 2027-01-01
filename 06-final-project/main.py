@@ -9,7 +9,10 @@ while choice != "0":
 
     choice = input("Choose an option: ")
 
-    if choice in ("1", "2", "3", "4"):
+    if choice == "0":
+        print("Goodbye!")
+
+    elif choice in ("1", "2", "3", "4"):
         a = float(input("Enter the first number: "))
         b = float(input("Enter the second number: "))
 
@@ -24,3 +27,6 @@ while choice != "0":
                 print("Cannot divide by zero")
             else:
                 print(a / b)
+
+    else:
+        print("Unknown option")
